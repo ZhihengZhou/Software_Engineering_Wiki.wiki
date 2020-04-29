@@ -23,4 +23,4 @@ This wiki is inspired by following Github projects' wiki, please feel free to ta
 
 ## Reference
 
-1. [online] Available at: <https://www.ozassignments.com/solution/itech7410-software-engineering-methodology-proof-reading-services> [Accessed 29 April 2020].
+1. [online] Available at: <https://www.ozassignments.com/solution/itech7410-software-engineering-methodology-proof-reading-services> [Accessed 29 April 2020]

@@ -1,10 +1,19 @@
 [[images/software_engineering.jpg|width=600px|align=left|float]][1]
 
-Welcome to the sample wiki for Software engineering course for SDUW (2020)!
+Welcome to the sample wiki for Software engineering course for SDUW (2020)! 
 
-In this page, we will introduce The Australian National University (ANU). Below are some subsections link for this page:
+This is a sample wiki for your first part of assignment. In this assignment, you are required to create multiple wiki pages to introduce several programming frameworks in groups (contain 8 to 10 students). You can choose any programming framework as topic, e.g. Django for web development. Please note that different groups should have **different** frameworks as topic.
 
-# The Australian National University
+Please feel free to clone this wiki to you local folder and inspect it, you can type below command in your terminal/command-line to clone this wiki:
+```html
+git clone 
+```
+
+In this wiki, we will introduce 
+* [The Australian National University](The-Australian-National-University)
+* [How to create and edit Github wiki](How-to-create-and-edit-Github-wiki)
+
+
 
 ## Reference
 

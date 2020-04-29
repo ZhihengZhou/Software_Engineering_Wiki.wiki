@@ -1,4 +1,4 @@
-[[images/software_engineering.png]]
+[[images/software_engineering.jpg]]
 
 Welcome to the sample wiki for Software engineering course for SDUW (2020)!
 

@@ -126,8 +126,8 @@ For example, in this sample wiki, we have two more wiki pages which are "Home.md
 ```
 
 And it will show us:
-* [Text Home link](Home)
-* [Text ANU link](The-Australian-National-University)
+* [Text for Home link](Home)
+* [Text for ANU link](The-Australian-National-University)
 
 For external links, the grammar is same as the internal link, but we should use the absolute url address as the link.
 For example, the code:

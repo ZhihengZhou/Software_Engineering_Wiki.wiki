@@ -2,7 +2,8 @@ This page is a tutorial page for Github wiki. This tutorial is based on []
 
 In this page, we will talk about how to create a Github page and how to edit it. Below are quick links for different part of this tutorial:
 * <a href="#create">How to create, edit, and add new Github wiki page</a>
-* <a href="#topics">How to add topics/sections title</a>
+* <a href="#topics">How to add topic/section title</a>
+* <a href="#lists">How to create ordered or unordered lists</a>
 * <a href="#links">How to create internal and external links</a>
 * <a href="#tables">How to add tables</a>
 * <a href="#images">How to add images</a>
@@ -65,7 +66,43 @@ And the corresponding effects for above codes in wiki pages are:
 ##### H5
 ###### H6
 
-Then, you can change the text behind the "#" to your topic title for topics/sections title.
+Then, you can change the text behind the "#" to your topic title for topic/section title.
+What is more, since there is a division line under the heading for H1 "#" and H2 "##", we suggest you to use H1 and H2 for your topic/section title.
+
+
+
+<a id="lists" />
+
+## How to create ordered or unordered lists
+
+Sometimes we want to add lists to our wiki. There are two types of list in markdown:
+* The first one is ordered list, which means there is a numeric label for each item. It is normally used when the items in this list have a order.
+* The second one is unordered list, which means the label for item is not a numeric number. It is normally used when the items in this list are equally important.
+
+The code for above two lists are:
+```html
+Ordered list:
+1. Item 1
+1. Item 2
+1. Item 3
+
+Unordered list:
+* Item
+* Item
+* Item
+```
+
+And the code will show us:
+
+Ordered list:
+1. Item 1
+1. Item 2
+1. Item 3
+
+Unordered list:
+* Item
+* Item
+* Item
 
 
 
@@ -108,3 +145,28 @@ By using the links, we can make the visitor redirect to other pages easily.
 <a id='tables' />
 
 ## How to add tables
+
+Apart from lists and links, we may also want to create tables in our wiki.
+
+The code for a sample table is:
+```html
+| Head 1        | Head 2        | Head 3        |
+| :------------ |:-------------:| -------------:|
+| left-aligned  | centered      | right-aligned |
+| row 2  col 1  | row 2  col 2  | row 2  col 3  |
+| row 3  col 1  | row 3  col 2  | row 2  col 3  |
+```
+
+The table will be:
+
+| Head 1        | Head 2        | Head 3        |
+| ------------- |:-------------:| -------------:|
+| left-aligned  | centered      | right-aligned |
+| row 2  col 1  | row 2  col 2  | row 2  col 3  |
+| row 3  col 1  | row 3  col 2  | row 2  col 3  |
+
+
+
+<a id="images">
+
+## How to add images

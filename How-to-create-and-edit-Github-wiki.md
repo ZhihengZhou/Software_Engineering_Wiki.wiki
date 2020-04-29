@@ -1,13 +1,13 @@
-This page is a tutorial page for Github wiki. This tutorial is based on []
+This page is a tutorial page for Github wiki. This tutorial is based on [Github markdown guides](https://guides.github.com/features/mastering-markdown/)[1] and [adam-p/markdown-here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)[2]. Please feel free to have a look for the original site.
 
 In this page, we will talk about how to create a Github page and how to edit it. Below are quick links for different part of this tutorial:
-* <a href="#create">How to create, edit, and add new Github wiki page</a>
-* <a href="#topics">How to add topic/section title</a>
-* <a href="#lists">How to create ordered or unordered lists</a>
-* <a href="#links">How to create internal and external links</a>
-* <a href="#tables">How to add tables</a>
-* <a href="#images">How to add images</a>
-* <a href="#anchor">How to add anchor links</a>
+* <a href="#create"> How to create, edit, and add new Github wiki page </a>
+* <a href="#topics"> How to add topic/section title </a>
+* <a href="#lists"> How to create ordered or unordered lists </a>
+* <a href="#links"> How to create internal and external links </a>
+* <a href="#tables"> How to add tables </a>
+* <a href="#images"> How to add images </a>
+* <a href="#anchor"> How to add anchor links </a>
 
 
 
@@ -121,8 +121,8 @@ For internal link, we can use the relative path to redirect:
 
 For example, in this sample wiki, we have two more wiki pages which are "Home.md" and "The-Australian-National-University.md". Then, the code for redirecting to these pages is:
 ```html
-* [Text Home link](Home)
-* [Text ANU link](The-Australian-National-University)
+* [Text for Home link](Home)
+* [Text for ANU link](The-Australian-National-University)
 ```
 
 And it will show us:
@@ -177,12 +177,14 @@ Basically, there are two ways to add images.
 The first one is loading online images directly by using its url. The grammar for this is similar to the links:
 ```html
 ![Alt text](image url)
+
 For example:
-![haha](https://seofiles.s3.amazonaws.com/seo/media/cache/6b/0b/6b0b91e1e3f3cc4c4244d8d5b1740944.jpg)
+
+![Alt text](https://seofiles.s3.amazonaws.com/seo/media/cache/6b/0b/6b0b91e1e3f3cc4c4244d8d5b1740944.jpg)
 ```
 
 The image for example code is:
-![haha](https://seofiles.s3.amazonaws.com/seo/media/cache/6b/0b/6b0b91e1e3f3cc4c4244d8d5b1740944.jpg)[2]
+![Alt text](https://seofiles.s3.amazonaws.com/seo/media/cache/6b/0b/6b0b91e1e3f3cc4c4244d8d5b1740944.jpg)[2]
 
 Please note that the extension of the image url should be a valid image extension (e.g. jpg, jpeg, png...)
 
@@ -191,7 +193,9 @@ The second one is upload your local images to the wiki. It is more complex than 
 To achieve it, we should clone the wiki project to our local path first. You can choose any path in your laptop as the source folder for the project. Then open the terminal/command-line in the source folder and type in:
 ```html
 git clone project_url
+
 To clone this wiki:
+
 git clone https://github.com/ZhihengZhou/Software_Engineering_Wiki.wiki.git
 ```
 
@@ -200,7 +204,9 @@ You can find your wiki url in your Github wiki page. The url is around the right
 If your already clone the project to your laptop, you can **go the project folder** and type in following code in terminal/command-line to update the project:
 ```html
 git pull project_url
+
 To update this wiki:
+
 git pull https://github.com/ZhihengZhou/Software_Engineering_Wiki.wiki.git
 ```
 
@@ -216,7 +222,9 @@ git push -u origin master
 Now, we have uploaded the images into the Github wiki. To add the local images to the wiki, we can just simply use the code:
 ```html
 [[your images path]]
+
 In this case, the image name is "software_engineering.jpg" and it is in the images folder. Then the code should be
+
 [[images/software_engineering.jpg]]
 ```
 
@@ -226,3 +234,44 @@ The image for example is shown below, which is same to the online example.
 However, we should obey the following rules for this operation:
 * Please make sure the project is **up-to-date** before you adding the images to your local project folder.
 * Please **do not make any change** while someone is uploading the images.
+
+
+
+<a id="anchor" />
+
+## How to add anchor links
+
+When our wiki page is long, it could be difficult for visitor to locate the target section they want. In this case, we may want to add anchor links to the top of our wiki page, which can help visitor to jump to their target section of current wiki page quickly.
+
+Below image shows the anchor link for anchor links of this wiki page:
+[[images/anchor.png]]
+
+If you click one of the anchor link, you may notice that the page will jump to the corresponding section.
+To achieve this, we can add a "anchor link" at the top of the page at first. Then we can add a kind of "flag" in the middle of the wiki page, which is the position you want the "anchor link" jump to. Normally , the "flag" will be set to the position which is above the target section/topic title.
+
+For the code of the "anchor link":
+```html
+<a href="#link_name"> Text or description for the link </a>
+
+For the anchor link of this section of this wiki page:
+
+<a href="#anchor"> How to add anchor links </a>
+```
+
+And for the code of the "flag":
+```html
+<a id="link_name" />
+
+For the flag of this section of this wiki page:
+
+<a id="anchor" />
+```
+
+Please note that the "link_name" should be the same for one pair of "anchor link" and "flag".
+
+
+
+## Reference
+1. Guides.github.com. 2014. Mastering Markdown · Github Guides. [online] Available at <https://guides.github.com/features/mastering-markdown/> [Accessed 29 April 2020].
+1. GitHub. 2017. Adam-P/Markdown-Here. [online] Available at: <https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet> [Accessed 29 April 2020].
+1. (2020) [online] Available at: <https://www.ozassignments.com/solution/itech7410-software-engineering-methodology-proof-reading-services> [Accessed 29 April 2020].

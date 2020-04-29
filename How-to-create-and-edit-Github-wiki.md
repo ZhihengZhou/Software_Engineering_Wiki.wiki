@@ -92,10 +92,19 @@ And it will show us:
 * [Text Home link](Home)
 * [Text ANU link](The-Australian-National-University)
 
-For external links, the grammar is same as the internal link, but we should use the absolute url address as the link, for example the code:
+For external links, the grammar is same as the internal link, but we should use the absolute url address as the link.
+For example, the code:
 ```html
 * [Concept of programming framework in "zhihu"](https://www.zhihu.com/question/325988088)
 ```
 
-And it will show:
+will show:
 * [Concept of programming framework in "zhihu"](https://www.zhihu.com/question/325988088)
+
+By using the links, we can make the visitor redirect to other pages easily.
+
+
+
+<a id='tables' />
+
+## How to add tables

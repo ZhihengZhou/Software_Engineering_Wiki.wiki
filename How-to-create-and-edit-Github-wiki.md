@@ -170,3 +170,59 @@ The table will be:
 <a id="images">
 
 ## How to add images
+
+To make our wiki visual appealing, we may want to add images to our wiki. 
+
+Basically, there are two ways to add images.
+The first one is loading online images directly by using its url. The grammar for this is similar to the links:
+```html
+![Alt text](image url)
+For example:
+![haha](https://seofiles.s3.amazonaws.com/seo/media/cache/6b/0b/6b0b91e1e3f3cc4c4244d8d5b1740944.jpg)
+```
+
+The image for example code is:
+![haha](https://seofiles.s3.amazonaws.com/seo/media/cache/6b/0b/6b0b91e1e3f3cc4c4244d8d5b1740944.jpg)[2]
+
+Please note that the extension of the image url should be a valid image extension (e.g. jpg, jpeg, png...)
+
+The second one is upload your local images to the wiki. It is more complex than the online one, but this way is more stable than previous one because the online url may become invalid somedays. 
+
+To achieve it, we should clone the wiki project to our local path first. You can choose any path in your laptop as the source folder for the project. Then open the terminal/command-line in the source folder and type in:
+```html
+git clone project_url
+To clone this wiki:
+git clone https://github.com/ZhihengZhou/Software_Engineering_Wiki.wiki.git
+```
+
+You can find your wiki url in your Github wiki page. The url is around the right-bottom of the page.
+
+If your already clone the project to your laptop, you can **go the project folder** and type in following code in terminal/command-line to update the project:
+```html
+git pull project_url
+To update this wiki:
+git pull https://github.com/ZhihengZhou/Software_Engineering_Wiki.wiki.git
+```
+
+After you have the **newest** version of project in your laptop, you can add images to the project folder. We suggest you to have a folder for images only. In this case, you can create a folder called "images" in your **project folder**. Then you can move any local image you want to the "images" folder.
+
+After that, we need to push the project back to the Github to upload all the images to your online wiki. By doing this, we should open the terminal/command-line in the project folder and type in:
+```html
+git add .
+git commit -m "Add images"
+git push -u origin master
+```
+
+Now, we have uploaded the images into the Github wiki. To add the local images to the wiki, we can just simply use the code:
+```html
+[[your images path]]
+In this case, the image name is "software_engineering.jpg" and it is in the images folder. Then the code should be
+[[images/software_engineering.jpg]]
+```
+
+The image for example is shown below, which is same to the online example.
+[[images/software_engineering.jpg]][2]
+
+However, we should obey the following rules for this operation:
+* Please make sure the project is **up-to-date** before you adding the images to your local project folder.
+* Please **do not make any change** while someone is uploading the images.

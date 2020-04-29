@@ -1,1 +1,1 @@
-[Home] (Home) | [ANU] (The-Australian-National-University) | [How to] (The-Australian-National-University)
+[Home] (https://github.com/ZhihengZhou/Software_Engineering_Wiki/wiki) | [ANU] (The-Australian-National-University) | [How to] (The-Australian-National-University)

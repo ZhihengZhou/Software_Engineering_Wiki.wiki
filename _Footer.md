@@ -1,1 +1,1 @@
-[Home](https://github.com/ZhihengZhou/Software_Engineering_Wiki/wiki) | [ANU](The-Australian-National-University) | [How to](https://github.com/ZhihengZhou/Software_Engineering_Wiki/wiki/How-to-create-and-edit-Github-wiki)
+[Home](Home) | [ANU](The-Australian-National-University) | [How to](How-to-create-and-edit-Github-wiki)

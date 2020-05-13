@@ -33,7 +33,7 @@ the following are all “essential attributes of good software”. Among followi
 * (c) Efficiency (responsiveness, processing time, memory utilisation etc..)
 * (d) Maintainability (can evolve to meet the changing needs of customers)
 <br/>
-<strong>Answer: (b) </strong>
+<strong>Answer: the best answer is (b), (a) is also acceptable. </strong>
 <br/>
 “Dependability”. Robustness is how a
 system recovers from errors. If a system recovers well from errors then it will be perceived as being more reliable. A possible answer is also (a) because usability depends, in part, on how the system recovers from user errors. The
